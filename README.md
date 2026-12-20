@@ -1,2 +1,10 @@
-# AAM
-Ara Ara Macro
+# AAM (Ara Ara Macro)
+
+The official repository for **Ara Ara Macro (AAM)** — created, maintained, and officially released by **AAMDEVS**.
+
+### Official Links
+* **Website:** https://aamacro.site
+* **Latest Release:** [v1.3.6](../../releases/latest)
+
+### Official Release Notice
+This repository is the **only official source** for AAM downloads and updates. For your security, always verify that you are downloading `AAM-Setup.exe` directly from the **Releases** page of this repository and avoid unofficial re-uploads.
