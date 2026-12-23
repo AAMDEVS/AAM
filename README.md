@@ -4,7 +4,7 @@ The official repository for **Ara Ara Macro (AAM)** - created, maintained, and o
 
 ### Official Links
 * **Website:** https://aamacro.site
-* **Latest Release:** [v1.4.9](../../releases/latest) - `AAM-Setup.exe` (35.7 MB)
+* **Latest Release:** [v1.5.0](../../releases/latest) - `AAM-Setup.exe` (38.5 MB)
 
 ### Official Release Notice
 This repository is the **only official source** for AAM downloads and updates. For your security, always verify that you are downloading `AAM-Setup.exe` directly from the **Releases** page of this repository and avoid unofficial re-uploads.
